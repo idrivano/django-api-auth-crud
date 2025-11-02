@@ -1,0 +1,15 @@
+# Fichiers sensibles
+.env
+
+# Environnements virtuels
+venv/
+ENV/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Fichiers temporaires
+*.log
+*.sqlite3
